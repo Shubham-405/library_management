@@ -1,0 +1,98 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:BOOK-{#####}",
+ "creation": "2026-05-11 20:26:24.954577",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_k1mk",
+  "author_name",
+  "book_title",
+  "isbn_number",
+  "column_break_cmtj",
+  "price",
+  "copies",
+  "pulication_date"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_k1mk",
+   "fieldtype": "Section Break",
+   "label": "Book Information"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "book_title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Book_title",
+   "no_copy": 1,
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "author_name",
+   "fieldtype": "Data",
+   "label": "Author Name"
+  },
+  {
+   "fieldname": "isbn_number",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "ISBN Number",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_cmtj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "price",
+   "fieldtype": "Float",
+   "label": "Price"
+  },
+  {
+   "fieldname": "copies",
+   "fieldtype": "Select",
+   "label": "Copies",
+   "options": "5\n10\n15\n20\n25"
+  },
+  {
+   "fieldname": "pulication_date",
+   "fieldtype": "Date",
+   "label": "Pulication Date"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-05-11 20:52:52.069781",
+ "modified_by": "Administrator",
+ "module": "Library Management",
+ "name": "Book",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
